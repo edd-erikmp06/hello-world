@@ -9,3 +9,7 @@ Hecho por Erik, en 1º DAW del IES La Asunción
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): Recopila una enorme lista de APIs gratuitas muy útiles para proyectos web.
 - [microsoft/vscode](https://github.com/microsoft/vscode): Es el editor de código principal que utilizamos en clase para programar.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): Me pareció interesante para optimizar flujos de trabajo con agentes de IA en desarrollo. Búsqueda: `language:javascript stars:>10000`.
+
+## Normas
+
+Todos los cambios llegan a `main` con un pull request.
